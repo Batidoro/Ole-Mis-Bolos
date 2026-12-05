@@ -1,40 +1,47 @@
 # Política de Privacidad de Ole Mis Bolos
 
-Última actualización: 1 de diciembre de 2026
+Última actualización: 5 de diciembre de 2026
+
 Batidoro Apps (en adelante, «el Responsable»), con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto batidoro@gmail.com, es responsable del tratamiento de los datos personales recogidos a través de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), disponible en Google Play.
 
-1. Datos que recopilamos y permisos
+## 1. Datos que recopilamos y permisos
 
-La Aplicación no requiere registro ni solicita datos personales directamente mediante formularios de alta. No obstante, para ofrecer sus funcionalidades, la Aplicación accede o puede solicitar los siguientes datos y permisos del dispositivo:
-• Cuenta de Google / Gmail: utilizada para vincular, identificar o gestionar funciones asociadas a la cuenta del usuario dentro de la Aplicación (como copias de seguridad, sincronización o envío de correos electrónicos).
-• Permisos opcionales del dispositivo (solicitados únicamente bajo acción o autorización expresa del usuario):
-	• Contactos y Teléfono: para facilitar la selección de contactos o iniciar llamadas directamente desde la Aplicación.
-	• WhatsApp y aplicaciones externas: para compartir información o iniciar conversaciones mediante aplicaciones de terceros instaladas en el dispositivo.
-	• Ubicación y Google Maps: para mostrar mapas, calcular rutas o localizar lugares vinculados a la actividad de la Aplicación.
-• Datos técnicos y de diagnóstico: información básica sobre el funcionamiento, modelo de dispositivo, versión del sistema operativo y registros de fallos necesarios para mantener la estabilidad de la Aplicación.
-Los datos accedidos mediante los permisos opcionales (contactos, teléfono o ubicación) se utilizan exclusivamente en tiempo real para ejecutar la acción solicitada por el usuario y no se almacenan ni se venden en servidores externos de Batidoro Apps.
+Para prestar sus funcionalidades principales de gestión de actuaciones y sincronización en la nube, la Aplicación trata las siguientes categorías de datos y permisos:
 
-2. Finalidad y base jurídica del tratamiento
+• Cuenta de Google y autenticación (Firebase Authentication): la Aplicación requiere iniciar sesión con tu cuenta de Google. Recibimos tu identificador de usuario (UID), nombre visible y dirección de correo electrónico para autenticar tu acceso, identificar al propietario o colaboradores de un calendario y registrar la autoría en el historial de cambios.
+• Datos de calendarios y actuaciones (Cloud Firestore): almacenamos en la nube los calendarios compartidos, reservas y negociaciones que introduces (localidad, provincia, estado de la fecha, horarios, observaciones y datos del gestor de contratación como nombre, teléfono y correo electrónico opcional), así como el registro de auditoría de modificaciones.
+• Integración opcional con Google Calendar: si decides vincular, importar o sincronizar un calendario de Google, la Aplicación accede a los eventos del calendario seleccionado mediante la API oficial de Google Calendar con el único fin de leer o sincronizar las actuaciones que solicites.
+• Contactos del dispositivo (permiso opcional READ_CONTACTS): únicamente si activas las sugerencias de agenda, la Aplicación consulta localmente los contactos del teléfono para autocompletar el nombre, teléfono y correo del gestor. No subimos ni sincronizamos tu agenda completa en servidores externos; solo se guardan en una ficha los datos que decidas incorporar manualmente.
+• Acciones externas (Teléfono, Correo, WhatsApp y Google Maps): la Aplicación no solicita permiso de ubicación del dispositivo ni accede en segundo plano a tus llamadas o mensajes. Al pulsar los botones de llamada, correo, WhatsApp o ruta en Google Maps, se abre la aplicación externa correspondiente del dispositivo con los datos de la ficha seleccionada.
+• Preferencias locales y personalización: el nombre personalizado de tu agrupación, la paleta de colores, el modo oscuro y la imagen de cabecera elegida se guardan localmente en tu dispositivo.
+
+## 2. Finalidad y base jurídica del tratamiento
 
 De conformidad con el Reglamento General de Protección de Datos (RGPD), tratamos los datos para:
-• Prestar las funcionalidades principales y opcionales de Ole Mis Bolos solicitadas por el usuario (ejecución de un contrato / prestación del servicio).
-• Gestionar permisos sensibles como ubicación o contactos únicamente cuando el usuario otorga su consentimiento expreso a través del sistema Android, pudiendo revocarlo en cualquier momento desde los ajustes del dispositivo.
-• Garantizar la seguridad, estabilidad y corrección de errores de la Aplicación (interés legítimo).
 
-3. Servicios de terceros y SDKs
+• Prestar el servicio solicitado: gestionar tu calendario de actuaciones, sincronizarlo en tiempo real entre dispositivos o con colaboradores autorizados y, si lo activas, con Google Calendar (ejecución de un contrato / prestación del servicio).
+• Facilitar el autocompletado desde tu agenda mediante el permiso opcional de Contactos únicamente bajo tu consentimiento expreso a través del sistema Android, que puedes revocar en cualquier momento desde los ajustes del dispositivo.
+• Garantizar la seguridad, el control de acceso por usuario y la integridad de los datos en la nube (interés legítimo y cumplimiento de medidas de seguridad).
+
+## 3. Servicios de terceros y encargados del tratamiento
 
 La Aplicación se distribuye e integra servicios de terceros necesarios para su funcionamiento, cada uno sujeto a sus propias condiciones y políticas de privacidad:
-• Google Play Services y Google Maps (servicios de distribución, autenticación de cuenta Google y mapas).
-• WhatsApp (únicamente cuando el usuario decide compartir contenido o abrir un chat externo desde la Aplicación).
 
-4. Conservación y eliminación de datos
+• Google LLC (Google Play Services, Google Sign-In, Firebase Authentication, Cloud Firestore, Google Calendar API y servicios de mapas/geocodificación de Android): utilizados para la distribución, autenticación de usuarios, almacenamiento sincronizado en la nube y funciones opcionales de calendario o rutas.
+• WhatsApp y aplicaciones de telefonía/correo del dispositivo: únicamente cuando decides iniciar una conversación, llamada o correo desde una ficha de actuación.
 
-Batidoro Apps no almacena bases de datos personales de los usuarios en servidores propios. Los datos gestionados localmente en el dispositivo o vinculados a tu cuenta de Google permanecerán bajo tu control mientras utilices la Aplicación o hasta que los elimines desde la propia app, los ajustes de Android o tu cuenta de Google. Para cualquier consulta o solicitud de supresión, puedes escribir a batidoro@gmail.com.
+## 4. Conservación y eliminación de datos
 
-5. Tus derechos (RGPD)
+Los datos de tu calendario, fichas de actuaciones e historial permanecen almacenados en Cloud Firestore mientras mantas activa tu cuenta y no los elimines.
+
+• Control directo desde la app: puedes eliminar fichas de actuación, borrar el historial de cambios, retirar el acceso a colaboradores, desvincular Google Calendar o cerrar sesión en cualquier momento desde la propia Aplicación.
+• Revocación de permisos: puedes revocar el acceso de la Aplicación a tu cuenta de Google o a Google Calendar desde los ajustes de seguridad de tu cuenta de Google, así como el permiso de Contactos en los ajustes de Android.
+• Solicitud de eliminación completa: si deseas solicitar la supresión definitiva de tu cuenta y de todos los datos asociados en Firebase Authentication y Cloud Firestore, escribe a batidoro@gmail.com indicando el correo de tu cuenta de Google y el UID mostrado en la app.
+
+## 5. Tus derechos (RGPD)
 
 Como usuario, puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad enviando un correo electrónico a batidoro@gmail.com. También tienes derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD) si consideras que el tratamiento de tus datos no se ajusta a la normativa vigente.
 
-6. Cambios en esta política
+## 6. Cambios en esta política
 
-Batidoro Apps podrá actualizar esta Política de Privacidad para adaptarla a novedades legislativas o cambios funcionales en la Aplicación. La versión vigente estará siempre disponible en el enlace público indicado en la ficha de Google Play y dentro de la propia Aplicación.
+Batidoro Apps podrá actualizar esta Política de Privacidad para adaptarla a novedades legislativas o cambios funcionales en la Aplicación. La versión vigente estará siempre disponible en el enlace público indicado en la ficha de Google Play y dentro de la propia Aplicación. en la ficha de Google Play y dentro de la propia Aplicación.
