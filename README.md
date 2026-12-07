@@ -1,5 +1,9 @@
+
+
+
 Ole Mis Bolos es la agenda diseñada para orquestas, bandas, charangas, grupos musicales y artistas que necesitan controlar su temporada de actuaciones sin confusiones ni dobles reservas.
 Centraliza todas tus fechas de 2027 en un calendario visual sincronizado en la nube y coordina a toda tu agrupación desde el móvil.
+
 
 Qué puedes hacer con Ole Mis Bolos:
 
