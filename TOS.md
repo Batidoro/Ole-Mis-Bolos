@@ -19,7 +19,9 @@ Todos los derechos de propiedad intelectual sobre el código fuente, diseño, in
 La descarga de la Aplicación en Google Play es gratuita y su acceso requiere autenticarse con una cuenta de Google válida. Ole Mis Bolos se distribuye en una única aplicación con dos modalidades y dos roles de calendario:
 
 • Versión gratuita (solo consulta): permite iniciar sesión, copiar tu identificador (UID), explorar un calendario de muestra interno (sin generar ningún calendario en tu cuenta hasta que actives la suscripción o prueba gratuita, o recibas un calendario compartido) o consultar en modo solo lectura un calendario compartido o tu propio calendario si la suscripción o prueba caduca, visualizar fichas y accesos rápidos de contacto o ruta y ajustar preferencias visuales locales, sin permisos para crear, grabar, editar o eliminar actuaciones ni sincronizar con Google Calendar.
+
 • Versión Premium (Suscripción anual con prueba gratuita): desbloquea todas las funciones de Propietario para crear, grabar, editar y eliminar fichas, personalizar el nombre de la agrupación en la nube, gestionar el historial, invitar colaboradores y vincular o sincronizar calendarios con Google Calendar.
+
 • Colaborador (Solo lectura): es el usuario invitado por un Propietario mediante su identificador (UID) para consultar las fechas de un calendario compartido y usar accesos rápidos de contacto o ruta, sin permisos de modificación ni acceso a cifras económicas ocultas en observaciones.
 
 Condiciones de suscripción, prueba gratuita, facturación y cancelación:
