@@ -23,4 +23,5 @@ Qué puedes hacer con Ole Mis Bolos:
 Modalidades de acceso:
 
 • Acceso gratuito: Inicia sesión con tu cuenta de Google para explorar el calendario de muestra o consultar en tiempo real cualquier calendario que un propietario comparta contigo en modo solo lectura.
+
 • Plan Pro (suscripción anual): Desbloquea la creación y edición de tu propio calendario, gestión de fichas, invitación de colaboradores y sincronización con Google Calendar.
