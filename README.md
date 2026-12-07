@@ -1,0 +1,1 @@
+Ole Mis Bolos es una herramienta móvil diseñada para gestionar y coordinar calendarios de actuaciones musicales, reservas, contactos de contratación e historial de cambios, con sincronización opcional en Google Calendar y accesos rápidos a mapas, teléfono y mensajería.
