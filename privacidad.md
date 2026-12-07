@@ -1,8 +1,8 @@
 # Política de Privacidad de Ole Mis Bolos
 
-Última actualización: 5 de diciembre de 2026
+Última actualización: 6 de diciembre de 2026
 
-Batidoro Apps (en adelante, «el Responsable»), con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto batidoro@gmail.com, es responsable del tratamiento de los datos personales recogidos a través de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), disponible en Google Play.
+Batidoro Apps (en adelante, «el Responsable»), con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto batidoro@gmail.com, es responsable del tratamiento de los datos personales recogidos a través de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), disponible de forma gratuita en Google Play (con suscripción anual opcional dentro de la app).
 
 ## 1. Datos que recopilamos y permisos
 
@@ -10,16 +10,17 @@ Para prestar sus funcionalidades principales de gestión de actuaciones y sincro
 
 • Cuenta de Google y autenticación (Firebase Authentication): la Aplicación requiere iniciar sesión con tu cuenta de Google. Recibimos tu identificador de usuario (UID), nombre visible y dirección de correo electrónico para autenticar tu acceso, identificar al propietario o colaboradores de un calendario y registrar la autoría en el historial de cambios.
 • Datos de calendarios y actuaciones (Cloud Firestore): almacenamos en la nube los calendarios compartidos, reservas y negociaciones que introduces (localidad, provincia, estado de la fecha, horarios, observaciones y datos del gestor de contratación como nombre, teléfono y correo electrónico opcional), así como el registro de auditoría de modificaciones.
+• Suscripción y compras (Google Play Billing): la Aplicación comprueba a través de Google Play el estado de tu suscripción anual Pro o período de prueba gratuita (historial de compras y estado de renovación), así como posibles licencias de prueba o cortesía en Cloud Firestore vinculadas a tu UID. Batidoro Apps no recibe ni almacena los datos de tu tarjeta o método de pago.
 • Integración opcional con Google Calendar: si decides vincular, importar o sincronizar un calendario de Google, la Aplicación accede a los eventos del calendario seleccionado mediante la API oficial de Google Calendar con el único fin de leer o sincronizar las actuaciones que solicites.
 • Contactos del dispositivo (permiso opcional READ_CONTACTS): únicamente si activas las sugerencias de agenda, la Aplicación consulta localmente los contactos del teléfono para autocompletar el nombre, teléfono y correo del gestor. No subimos ni sincronizamos tu agenda completa en servidores externos; solo se guardan en una ficha los datos que decidas incorporar manualmente.
-• Acciones externas (Teléfono, Correo, WhatsApp y Google Maps): la Aplicación no solicita permiso de ubicación del dispositivo ni accede en segundo plano a tus llamadas o mensajes. Al pulsar los botones de llamada, correo, WhatsApp o ruta en Google Maps, se abre la aplicación externa correspondiente del dispositivo con los datos de la ficha seleccionada.
+• Búsqueda de localidades y acciones externas (Teléfono, Correo, WhatsApp y Google Maps): la Aplicación no solicita permiso de ubicación del dispositivo ni accede en segundo plano a tus llamadas o mensajes. Si solicitas buscar una pedanía o localidad pequeña, el texto introducido se consulta mediante el servicio de mapas/geocodificación para sugerir la provincia. Al pulsar los botones de llamada, correo, WhatsApp o ruta en Google Maps, se abre la aplicación externa correspondiente del dispositivo con los datos de la ficha seleccionada.
 • Preferencias locales y personalización: el nombre personalizado de tu agrupación, la paleta de colores, el modo oscuro y la imagen de cabecera elegida se guardan localmente en tu dispositivo.
 
 ## 2. Finalidad y base jurídica del tratamiento
 
 De conformidad con el Reglamento General de Protección de Datos (RGPD), tratamos los datos para:
 
-• Prestar el servicio solicitado: gestionar tu calendario de actuaciones, sincronizarlo en tiempo real entre dispositivos o con colaboradores autorizados y, si lo activas, con Google Calendar (ejecución de un contrato / prestación del servicio).
+• Prestar el servicio solicitado: gestionar tu calendario de actuaciones, sincronizarlo en tiempo real entre dispositivos o con colaboradores autorizados, verificar tu suscripción Pro y, si lo activas, sincronizar con Google Calendar (ejecución de un contrato / prestación del servicio).
 • Facilitar el autocompletado desde tu agenda mediante el permiso opcional de Contactos únicamente bajo tu consentimiento expreso a través del sistema Android, que puedes revocar en cualquier momento desde los ajustes del dispositivo.
 • Garantizar la seguridad, el control de acceso por usuario y la integridad de los datos en la nube (interés legítimo y cumplimiento de medidas de seguridad).
 
@@ -27,12 +28,12 @@ De conformidad con el Reglamento General de Protección de Datos (RGPD), tratamo
 
 La Aplicación se distribuye e integra servicios de terceros necesarios para su funcionamiento, cada uno sujeto a sus propias condiciones y políticas de privacidad:
 
-• Google LLC (Google Play Services, Google Sign-In, Firebase Authentication, Cloud Firestore, Google Calendar API y servicios de mapas/geocodificación de Android): utilizados para la distribución, autenticación de usuarios, almacenamiento sincronizado en la nube y funciones opcionales de calendario o rutas.
+• Google LLC (Google Play Store, Google Play Billing, Google Play Services, Google Sign-In, Firebase Authentication, Cloud Firestore, Google Calendar API y servicios de mapas/geocodificación de Android): utilizados para la distribución, gestión de suscripciones y prueba gratuita, autenticación de usuarios, almacenamiento sincronizado en la nube y funciones opcionales de calendario o rutas.
 • WhatsApp y aplicaciones de telefonía/correo del dispositivo: únicamente cuando decides iniciar una conversación, llamada o correo desde una ficha de actuación.
 
 ## 4. Conservación y eliminación de datos
 
-Los datos de tu calendario, fichas de actuaciones e historial permanecen almacenados en Cloud Firestore mientras mantas activa tu cuenta y no los elimines.
+Los datos de tu calendario, fichas de actuaciones e historial permanecen almacenados en Cloud Firestore mientras mantengas activa tu cuenta y no los elimines.
 
 • Control directo desde la app: puedes eliminar fichas de actuación, borrar el historial de cambios, retirar el acceso a colaboradores, desvincular Google Calendar o cerrar sesión en cualquier momento desde la propia Aplicación.
 • Revocación de permisos: puedes revocar el acceso de la Aplicación a tu cuenta de Google o a Google Calendar desde los ajustes de seguridad de tu cuenta de Google, así como el permiso de Contactos en los ajustes de Android.
@@ -44,4 +45,4 @@ Como usuario, puedes ejercer tus derechos de acceso, rectificación, supresión,
 
 ## 6. Cambios en esta política
 
-Batidoro Apps podrá actualizar esta Política de Privacidad para adaptarla a novedades legislativas o cambios funcionales en la Aplicación. La versión vigente estará siempre disponible en el enlace público indicado en la ficha de Google Play y dentro de la propia Aplicación. en la ficha de Google Play y dentro de la propia Aplicación.
+Batidoro Apps podrá actualizar esta Política de Privacidad para adaptarla a novedades legislativas o cambios funcionales en la Aplicación. La versión vigente estará siempre disponible en el enlace público indicado en la ficha de Google Play y dentro de la propia Aplicación.
